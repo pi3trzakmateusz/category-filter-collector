@@ -1,0 +1,18 @@
+{
+  "name": "Media Expert 'Plyty do zabudowy' filter state (real capture)",
+  "request": {
+    "method": "GET",
+    "url": "/spark-state/demo-plyty-do-zabudowy"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json; charset=utf-8" },
+    "bodyFileName": "me/plyty-do-zabudowy.filter-state.json"
+  },
+  "metadata": {
+    "fixture": "real-capture",
+    "source": "https://www.mediaexpert.pl/agd-do-zabudowy/plyty-do-zabudowy (state document /spark-state/<id> loaded by the page)",
+    "retrievedUtc": "2026-12-01T16:53:05Z",
+    "note": "Complete Product:NewFilterServiceState.state entry (20 filters) at the same path as in the real document; the other top-level entries and the value keys image, color, delta_url and filter_children_ids were not captured."
+  }
+}

@@ -1,0 +1,16 @@
+scraper:
+  http:
+    min-delay-per-host: 0s
+    initial-backoff: 200ms
+  hosts:
+    - host: mediamarkt-fixture
+      retailer: mediamarkt
+      allow-insecure: true
+      categories:
+        - http://mediamarkt-fixture:8080/pl/category/ekspresy-cisnieniowe-25687.html
+    - host: mediaexpert-fixture
+      retailer: mediaexpert
+      allow-insecure: true
+      categories:
+        - http://mediaexpert-fixture:8080/agd-do-zabudowy/plyty-grzewcze
+        - http://mediaexpert-fixture:8080/agd-do-zabudowy/plyty-do-zabudowy

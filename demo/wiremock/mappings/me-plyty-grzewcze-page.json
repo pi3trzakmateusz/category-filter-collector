@@ -1,0 +1,16 @@
+{
+  "name": "Media Expert 'Plyty grzewcze' listing page, version 1 (synthetic)",
+  "request": {
+    "method": "GET",
+    "url": "/agd-do-zabudowy/plyty-grzewcze"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "text/html; charset=utf-8" },
+    "bodyFileName": "me/plyty-grzewcze-page-v1.synthetic.html"
+  },
+  "metadata": {
+    "fixture": "synthetic",
+    "note": "Assignment example category. The page references state document demo-plyty-grzewcze-v1."
+  }
+}

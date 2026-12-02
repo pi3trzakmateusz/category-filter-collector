@@ -1,0 +1,17 @@
+{
+  "name": "OVERRIDE: 'Plyty grzewcze' page without the state reference (synthetic)",
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "url": "/agd-do-zabudowy/plyty-grzewcze"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "text/html; charset=utf-8" },
+    "bodyFileName": "me/plyty-grzewcze-page-broken.synthetic.html"
+  },
+  "metadata": {
+    "fixture": "synthetic",
+    "note": "Simulates an unrecognised page structure: the scrape must fail with UNRECOGNISED_STRUCTURE and keep the previous snapshot. Among overrides of equal priority, WireMock uses the most recently added one."
+  }
+}

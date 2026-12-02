@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Płyty grzewcze - SYNTHETIC demo fixture</title>
+<!-- SYNTHETIC demo fixture (v2, references state v2), not captured from mediaexpert.pl.
+     It reproduces the markers the Media Expert adapter relies on, as observed on real listing pages:
+     a #filtersBox sidebar and a script#state[type=ssr-state] holding the id of the filter state
+     document served at /spark-state/<id>. -->
+</head>
+<body>
+<div class="layout-listing">
+<div id="filtersBox" class="filters-box"><!-- server-rendered filter groups omitted: the adapter reads the state document --></div>
+</div>
+<script type="ssr-state" id="state">demo-plyty-grzewcze-v2</script>
+</body>
+</html>

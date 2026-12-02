@@ -1,0 +1,16 @@
+{
+  "name": "Media Expert 'Plyty grzewcze' filter state, version 1 (synthetic)",
+  "request": {
+    "method": "GET",
+    "url": "/spark-state/demo-plyty-grzewcze-v1"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json; charset=utf-8" },
+    "bodyFileName": "me/plyty-grzewcze-state-v1.synthetic.json"
+  },
+  "metadata": {
+    "fixture": "synthetic",
+    "note": "Assignment example values: Status (Nowosc 22, Dostepny 269, Niedostepny 10, Wysylka w 24h 262) and Producent (Amica 43 ... Ciarko Design 5), with a hidden filter between them."
+  }
+}

@@ -1,0 +1,54 @@
+spring:
+  application:
+    name: category-filter-collector
+  datasource:
+    url: jdbc:postgresql://localhost:5432/filtercollector
+    username: filtercollector
+    password: filtercollector
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  task:
+    scheduling:
+      shutdown:
+        await-termination: true
+        await-termination-period: 60s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-components: always
+
+scraper:
+  schedule:
+    cron: "0 0 4 * * *"
+    zone: Europe/Warsaw
+  http:
+    user-agent: category-filter-collector/1.0
+    timeout: 20s
+    max-body-size: 10MB
+    max-attempts: 3
+    initial-backoff: 2s
+    max-retry-after: 30s
+    max-redirects: 2
+    min-delay-per-host: 2s
+  hosts:
+    - host: mediamarkt.pl
+      retailer: mediamarkt
+      categories:
+        - https://mediamarkt.pl/pl/category/ekspresy-cisnieniowe-25687.html
+        - https://mediamarkt.pl/pl/category/smartfony-25983.html
+        - https://mediamarkt.pl/pl/category/tablety-multimedialne-26131.html
+        - https://mediamarkt.pl/pl/category/plyty-do-zabudowy-25767.html
+    - host: www.mediaexpert.pl
+      retailer: mediaexpert
+      categories:
+        - https://www.mediaexpert.pl/agd-male/ekspresy-i-kawa/ekspresy-cisnieniowe
+        - https://www.mediaexpert.pl/smartfony-i-zegarki/smartfony
+        - https://www.mediaexpert.pl/komputery-i-tablety/tablety-i-e-booki/tablety
+        - https://www.mediaexpert.pl/agd-do-zabudowy/plyty-do-zabudowy

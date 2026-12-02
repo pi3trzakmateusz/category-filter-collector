@@ -1,0 +1,18 @@
+services:
+  fixture:
+    build: demo/wiremock
+    command: ["--disable-banner", "--max-request-journal-entries", "1000"]
+    ports:
+      - "127.0.0.1:${FIXTURE_PORT:-8089}:8080"
+    networks:
+      default:
+        aliases:
+          - mediamarkt-fixture
+          - mediaexpert-fixture
+
+  app:
+    environment:
+      SPRING_PROFILES_ACTIVE: demo
+    depends_on:
+      fixture:
+        condition: service_healthy

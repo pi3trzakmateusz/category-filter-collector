@@ -1,0 +1,18 @@
+{
+  "name": "MediaMarkt coffee machines category (real captured excerpt)",
+  "request": {
+    "method": "GET",
+    "url": "/pl/category/ekspresy-cisnieniowe-25687.html"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "text/html; charset=utf-8" },
+    "bodyFileName": "mm/ekspresy-cisnieniowe-25687.preloaded-state-excerpt.html"
+  },
+  "metadata": {
+    "fixture": "real-capture",
+    "source": "https://mediamarkt.pl/pl/category/ekspresy-cisnieniowe-25687.html",
+    "retrievedUtc": "2026-12-01T16:50:02Z",
+    "note": "Evidence excerpt: the categoryV4 entry of window.__PRELOADED_STATE__ is a byte-exact slice of the original page; the outer page skeleton is trimmed."
+  }
+}

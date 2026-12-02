@@ -1,0 +1,173 @@
+{
+  "_comment": "SYNTHETIC demo fixture (v1), not captured from mediaexpert.pl. Same shape as the real /spark-state/<id> document: the filters live under \"Product:NewFilterServiceState.state\". Values are the assignment example for 'Plyty grzewcze'; the hidden filter between Status and Producent must not appear in the output.",
+  "Product:NewFilterServiceState.state": {
+    "categoryId": 0,
+    "filters": [
+      {
+        "id": 0,
+        "code": "status",
+        "name": "Status",
+        "slug": "status",
+        "has_description": false,
+        "order": 0,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "nowosc",
+            "code": null,
+            "name": "Nowość",
+            "product_count": 22,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "nowosc"
+          },
+          {
+            "id": "dostepny",
+            "code": null,
+            "name": "Dostępny",
+            "product_count": 269,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "dostepny"
+          },
+          {
+            "id": "niedostepny",
+            "code": null,
+            "name": "Niedostępny",
+            "product_count": 10,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "niedostepny"
+          },
+          {
+            "id": "wysylka-w-24h",
+            "code": null,
+            "name": "Wysyłka w 24h",
+            "product_count": 262,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "wysylka-w-24h"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 0,
+        "code": "product_variants",
+        "name": "WARIANTY PRODUKTU",
+        "slug": "warianty-produktu",
+        "has_description": false,
+        "order": 1,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "wariant-a",
+            "code": null,
+            "name": "Wariant A",
+            "product_count": 3,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "wariant-a"
+          },
+          {
+            "id": "wariant-b",
+            "code": null,
+            "name": "Wariant B",
+            "product_count": 4,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "wariant-b"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": true,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 0,
+        "code": "producer",
+        "name": "Producent",
+        "slug": "producent",
+        "has_description": false,
+        "order": 2,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "amica",
+            "code": null,
+            "name": "Amica",
+            "product_count": 43,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "amica"
+          },
+          {
+            "id": "amzchef",
+            "code": null,
+            "name": "Amzchef",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "amzchef"
+          },
+          {
+            "id": "beko",
+            "code": null,
+            "name": "Beko",
+            "product_count": 33,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "beko"
+          },
+          {
+            "id": "bosch",
+            "code": null,
+            "name": "Bosch",
+            "product_count": 35,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "bosch"
+          },
+          {
+            "id": "candy",
+            "code": null,
+            "name": "Candy",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "candy"
+          },
+          {
+            "id": "ciarko-design",
+            "code": null,
+            "name": "Ciarko Design",
+            "product_count": 5,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "ciarko-design"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      }
+    ]
+  }
+}

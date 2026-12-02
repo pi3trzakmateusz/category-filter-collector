@@ -1,0 +1,17 @@
+{
+  "name": "OVERRIDE: 'Plyty grzewcze' page now references state version 2 (synthetic)",
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "url": "/agd-do-zabudowy/plyty-grzewcze"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "text/html; charset=utf-8" },
+    "bodyFileName": "me/plyty-grzewcze-page-v2.synthetic.html"
+  },
+  "metadata": {
+    "fixture": "synthetic",
+    "note": "Post to /__admin/mappings to simulate changed data; POST /__admin/mappings/reset restores version 1."
+  }
+}

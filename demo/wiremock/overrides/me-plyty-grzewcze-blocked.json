@@ -1,0 +1,23 @@
+{
+  "name": "OVERRIDE: 'Plyty grzewcze' answered with a Cloudflare challenge (real captured body)",
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "url": "/agd-do-zabudowy/plyty-grzewcze"
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html; charset=UTF-8",
+      "cf-mitigated": "challenge",
+      "Server": "cloudflare"
+    },
+    "bodyFileName": "me/curl-403-challenge-trimmed.html"
+  },
+  "metadata": {
+    "fixture": "real-capture",
+    "source": "https://www.mediaexpert.pl/agd-do-zabudowy/plyty-grzewcze answered to curl",
+    "retrievedUtc": "2026-12-01T16:49:37Z",
+    "note": "Status, cf-mitigated header and body as observed (inline base64 fonts and images trimmed). The scrape must end BLOCKED after one request."
+  }
+}

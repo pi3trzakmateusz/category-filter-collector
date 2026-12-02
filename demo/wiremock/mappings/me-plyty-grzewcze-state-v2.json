@@ -1,0 +1,16 @@
+{
+  "name": "Media Expert 'Plyty grzewcze' filter state, version 2 (synthetic)",
+  "request": {
+    "method": "GET",
+    "url": "/spark-state/demo-plyty-grzewcze-v2"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json; charset=utf-8" },
+    "bodyFileName": "me/plyty-grzewcze-state-v2.synthetic.json"
+  },
+  "metadata": {
+    "fixture": "synthetic",
+    "note": "Changes against v1: Dostepny 271, Bosch 36, no count (null) for 'Wysylka w 24h', new value Electrolux with count 0. Served only after overrides/me-plyty-grzewcze-v2.json is posted."
+  }
+}

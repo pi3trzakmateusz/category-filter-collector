@@ -1,0 +1,2496 @@
+{
+  "Product:NewFilterServiceState.state": {
+    "categoryId": 12942,
+    "filters": [
+      {
+        "id": 0,
+        "code": "availability_name",
+        "name": "DOSTĘPNOŚĆ",
+        "slug": "AVAILABILITY",
+        "has_description": false,
+        "order": 0,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "Dostępny",
+            "code": null,
+            "name": "Dostępny natychmiast",
+            "product_count": 455,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "dostepny"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 0,
+        "code": "promotions",
+        "name": "PROMOCJE",
+        "slug": "promocje",
+        "has_description": false,
+        "order": 2,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "61991",
+            "code": null,
+            "name": "10% rabatu - Tylko w Apce",
+            "product_count": 75,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61991"
+          },
+          {
+            "id": "61817",
+            "code": null,
+            "name": "100 zł za wydane 800 zł",
+            "product_count": 103,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61817"
+          },
+          {
+            "id": "61983",
+            "code": null,
+            "name": "200 zł rabatu za wydane 1500 zł",
+            "product_count": 57,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61983"
+          },
+          {
+            "id": "61583",
+            "code": null,
+            "name": "50% rabatu na drugi tańszy produkt",
+            "product_count": 14,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61583"
+          },
+          {
+            "id": "25664",
+            "code": null,
+            "name": "Cena z kodem",
+            "product_count": 257,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "25664"
+          },
+          {
+            "id": "20910",
+            "code": null,
+            "name": "Drugi -30% lub piąty za 1 zł!",
+            "product_count": 507,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "20910"
+          },
+          {
+            "id": "61891",
+            "code": null,
+            "name": "Drugi produkt 40% taniej - Amica",
+            "product_count": 15,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61891"
+          },
+          {
+            "id": "61601",
+            "code": null,
+            "name": "Drugi tańszy produkt 40% taniej",
+            "product_count": 16,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61601"
+          },
+          {
+            "id": "38238",
+            "code": null,
+            "name": "Limitowane okazje",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "38238"
+          },
+          {
+            "id": "55117",
+            "code": null,
+            "name": "MPM - Odbierz nagrodę",
+            "product_count": 11,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "55117"
+          },
+          {
+            "id": "51127",
+            "code": null,
+            "name": "Płyta indukcyjna 50 % taniej",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "51127"
+          },
+          {
+            "id": "60417",
+            "code": null,
+            "name": "Płyta za 1 zł",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "60417"
+          },
+          {
+            "id": "51500",
+            "code": null,
+            "name": "Stówka wraca BLIKIEM - Electrolux AEG",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "51500"
+          },
+          {
+            "id": "37998",
+            "code": null,
+            "name": "Taniej w aplikacji",
+            "product_count": 6,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "37998"
+          },
+          {
+            "id": "61875",
+            "code": null,
+            "name": "Taniej z kodem",
+            "product_count": 6,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61875"
+          },
+          {
+            "id": "59896",
+            "code": null,
+            "name": "Wniesienie i montaż za 1 zł",
+            "product_count": 27,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "59896"
+          },
+          {
+            "id": "59692",
+            "code": null,
+            "name": "Zyskaj nawet 3000 zł zwrotu",
+            "product_count": 49,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "59692"
+          },
+          {
+            "id": "59966",
+            "code": null,
+            "name": "Zyskaj nawet 500 zł przy wymianie starego sprzętu na nowy",
+            "product_count": 27,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "59966"
+          },
+          {
+            "id": "59694",
+            "code": null,
+            "name": "Zyskaj nawet 6500 zł zwrotu",
+            "product_count": 23,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "59694"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 3474846,
+        "code": "TOP_HIT",
+        "name": "TOP HIT",
+        "slug": "top-hit",
+        "has_description": false,
+        "order": 3,
+        "position": "LEFT",
+        "slug_order": 286720,
+        "filter_value": [
+          {
+            "id": "180671026",
+            "code": "Tak",
+            "name": "Tak",
+            "product_count": 15,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 0,
+        "code": "instalments",
+        "name": "RATY",
+        "slug": "raty",
+        "has_description": false,
+        "order": 4,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "59880",
+            "code": null,
+            "name": "Do 40 rat 0% RRSO 0% i do marca nie płacisz",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "59880"
+          },
+          {
+            "id": "61257",
+            "code": null,
+            "name": "Nawet 4 raty gratis",
+            "product_count": 357,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61257"
+          },
+          {
+            "id": "61247",
+            "code": null,
+            "name": "Pierwsza rata gratis i 20 rat 0% i do maja nie płacisz RRSO 0%",
+            "product_count": 326,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "61247"
+          },
+          {
+            "id": "2067",
+            "code": null,
+            "name": "Raty 0% RRSO 0%",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "2067"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 151,
+        "code": "producer",
+        "name": "MARKA",
+        "slug": "marka",
+        "has_description": false,
+        "order": 10,
+        "position": "LEFT",
+        "slug_order": 11994,
+        "filter_value": [
+          {
+            "id": "108585308",
+            "code": "group_ELECTROLUX",
+            "name": "ELECTROLUX",
+            "product_count": 80,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "electrolux"
+          },
+          {
+            "id": "8664251",
+            "code": "group_BOSCH",
+            "name": "BOSCH",
+            "product_count": 49,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "bosch"
+          },
+          {
+            "id": "106823969",
+            "code": "group_SAMSUNG",
+            "name": "SAMSUNG",
+            "product_count": 28,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "samsung"
+          },
+          {
+            "id": "144757660",
+            "code": "group_HISENSE",
+            "name": "HISENSE",
+            "product_count": 13,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "hisense"
+          },
+          {
+            "id": "1774161",
+            "code": "AMICA",
+            "name": "AMICA",
+            "product_count": 60,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "amica"
+          },
+          {
+            "id": "1767951",
+            "code": "WHIRLPOOL",
+            "name": "WHIRLPOOL",
+            "product_count": 40,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "whirlpool"
+          },
+          {
+            "id": "1794007",
+            "code": "SIEMENS",
+            "name": "SIEMENS",
+            "product_count": 24,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "siemens"
+          },
+          {
+            "id": "1787964",
+            "code": "BEKO",
+            "name": "BEKO",
+            "product_count": 33,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "beko"
+          },
+          {
+            "id": "1846199",
+            "code": "HAIER",
+            "name": "HAIER",
+            "product_count": 29,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "haier"
+          },
+          {
+            "id": "105845199",
+            "code": "group_AEG",
+            "name": "AEG",
+            "product_count": 11,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "aeg"
+          },
+          {
+            "id": "1788910",
+            "code": "TEKA",
+            "name": "TEKA",
+            "product_count": 38,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "teka"
+          },
+          {
+            "id": "1787220",
+            "code": "GORENJE",
+            "name": "GORENJE",
+            "product_count": 23,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "gorenje"
+          },
+          {
+            "id": "2481793",
+            "code": "SOLGAZ",
+            "name": "SOLGAZ",
+            "product_count": 20,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "solgaz"
+          },
+          {
+            "id": "1784968",
+            "code": "SMEG",
+            "name": "SMEG",
+            "product_count": 39,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "smeg"
+          },
+          {
+            "id": "2051348",
+            "code": "MIELE",
+            "name": "MIELE",
+            "product_count": 8,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "miele"
+          },
+          {
+            "id": "1774729",
+            "code": "CANDY",
+            "name": "CANDY",
+            "product_count": 24,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "candy"
+          },
+          {
+            "id": "2003408",
+            "code": "CONCEPT",
+            "name": "CONCEPT",
+            "product_count": 4,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "concept"
+          },
+          {
+            "id": "1791844",
+            "code": "INDESIT",
+            "name": "INDESIT",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "indesit"
+          },
+          {
+            "id": "1889144",
+            "code": "AKPO",
+            "name": "AKPO",
+            "product_count": 8,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "akpo"
+          },
+          {
+            "id": "1809627",
+            "code": "SHARP",
+            "name": "SHARP",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "sharp"
+          },
+          {
+            "id": "82080897",
+            "code": "MIDEA",
+            "name": "MIDEA",
+            "product_count": 9,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "midea"
+          },
+          {
+            "id": "1796580",
+            "code": "MPM",
+            "name": "MPM",
+            "product_count": 17,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "mpm"
+          },
+          {
+            "id": "2713026",
+            "code": "LIN",
+            "name": "LIN",
+            "product_count": 9,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "lin"
+          },
+          {
+            "id": "109122262",
+            "code": "DYNAXO",
+            "name": "DYNAXO",
+            "product_count": 9,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "dynaxo"
+          },
+          {
+            "id": "3621363",
+            "code": "FINLUX",
+            "name": "FINLUX",
+            "product_count": 3,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "finlux"
+          },
+          {
+            "id": "13170583",
+            "code": "group_BERG",
+            "name": "BERG",
+            "product_count": 7,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "berg"
+          },
+          {
+            "id": "3588867",
+            "code": "TCL",
+            "name": "TCL",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tcl"
+          },
+          {
+            "id": "6980221",
+            "code": "FALMEC",
+            "name": "FALMEC",
+            "product_count": 4,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "falmec"
+          },
+          {
+            "id": "68779223",
+            "code": "group_ETA",
+            "name": "ETA",
+            "product_count": 3,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "eta"
+          },
+          {
+            "id": "29857123",
+            "code": "SMITH&BROWN",
+            "name": "SMITH&BROWN",
+            "product_count": 5,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "smith-brown"
+          },
+          {
+            "id": "2263966",
+            "code": "PHILCO",
+            "name": "PHILCO",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "philco"
+          },
+          {
+            "id": "2011676",
+            "code": "VDB",
+            "name": "VDB",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "vdb"
+          },
+          {
+            "id": "1926166",
+            "code": "ELICA",
+            "name": "ELICA",
+            "product_count": 13,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "elica"
+          },
+          {
+            "id": "179628806",
+            "code": "ISEASY",
+            "name": "ISEASY",
+            "product_count": 28,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "iseasy"
+          },
+          {
+            "id": "17898235",
+            "code": "group_LG",
+            "name": "LG",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "lg"
+          },
+          {
+            "id": "1782534",
+            "code": "GASMASTER",
+            "name": "GASMASTER",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "gasmaster"
+          },
+          {
+            "id": "1776938",
+            "code": "ELECTRO-LINE",
+            "name": "ELECTRO-LINE",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "electro-line"
+          },
+          {
+            "id": "144760722",
+            "code": "group_GRUNDIG",
+            "name": "GRUNDIG",
+            "product_count": 4,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "grundig"
+          },
+          {
+            "id": "142898564",
+            "code": "XBERG",
+            "name": "XBERG",
+            "product_count": 8,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "xberg"
+          },
+          {
+            "id": "137560842",
+            "code": "BRANDT",
+            "name": "BRANDT",
+            "product_count": 3,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "brandt"
+          },
+          {
+            "id": "131284818",
+            "code": "KLUGE",
+            "name": "KLUGE",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "kluge"
+          },
+          {
+            "id": "125209894",
+            "code": "ASKO",
+            "name": "ASKO",
+            "product_count": 9,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "asko"
+          },
+          {
+            "id": "109030924",
+            "code": "DREAME",
+            "name": "DREAME",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "dreame"
+          },
+          {
+            "id": "105099907",
+            "code": "FRANKE",
+            "name": "FRANKE",
+            "product_count": 31,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "franke"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623044,
+        "code": "rodzaj płyty",
+        "name": "RODZAJ PŁYTY",
+        "slug": "rodzaj-plyty",
+        "has_description": true,
+        "order": 11,
+        "position": "LEFT",
+        "slug_order": 35609,
+        "filter_value": [
+          {
+            "id": "4823071",
+            "code": "Indukcyjna",
+            "name": "Indukcyjna",
+            "product_count": 375,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "indukcyjna"
+          },
+          {
+            "id": "4823304",
+            "code": "Gazowa",
+            "name": "Gazowa",
+            "product_count": 213,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "gazowa"
+          },
+          {
+            "id": "109185930",
+            "code": "Gazowa bez płomieni",
+            "name": "Gazowa bez płomieni",
+            "product_count": 28,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "gazowa-bez-plomieni"
+          },
+          {
+            "id": "4812406",
+            "code": "Ceramiczna",
+            "name": "Ceramiczna",
+            "product_count": 77,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "ceramiczna"
+          },
+          {
+            "id": "5594372",
+            "code": "Gazowo-indukcyjna",
+            "name": "Gazowo-indukcyjna",
+            "product_count": 8,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "gazowo-indukcyjna"
+          },
+          {
+            "id": "6306526",
+            "code": "Elektryczna",
+            "name": "Elektryczna",
+            "product_count": 12,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "elektryczna"
+          },
+          {
+            "id": "133892246",
+            "code": "Gazowo-ceramiczna",
+            "name": "Gazowo-ceramiczna",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "gazowo-ceramiczna"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623043,
+        "code": "kolor płyty grzewczej",
+        "name": "KOLOR DOMINUJĄCY",
+        "slug": "kolor-dominujacy",
+        "has_description": false,
+        "order": 12,
+        "position": "LEFT",
+        "slug_order": 35615,
+        "filter_value": [
+          {
+            "id": "92066377",
+            "code": "group_Beżowy/brązowy",
+            "name": "Beżowy/brązowy",
+            "product_count": 13,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "bezowy-brazowy"
+          },
+          {
+            "id": "92066375",
+            "code": "group_Biały",
+            "name": "Biały",
+            "product_count": 41,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "bialy"
+          },
+          {
+            "id": "92066371",
+            "code": "group_Czarny",
+            "name": "Czarny",
+            "product_count": 524,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "czarny"
+          },
+          {
+            "id": "182057932",
+            "code": "group_Czarny mat",
+            "name": "Czarny mat",
+            "product_count": 63,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "group-czarny-mat"
+          },
+          {
+            "id": "92066373",
+            "code": "group_Srebrny/szary",
+            "name": "Srebrny/szary",
+            "product_count": 66,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "srebrny-szary"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623036,
+        "code": "szerokość [cm]",
+        "name": "SZEROKOŚĆ [cm]",
+        "slug": "szerokosc-cm",
+        "has_description": true,
+        "order": 13,
+        "position": "LEFT",
+        "slug_order": 35611,
+        "filter_value": [
+          {
+            "id": "98322769",
+            "code": "group_do 50",
+            "name": "do 50",
+            "product_count": 90,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "108598828",
+                "code": "28.4",
+                "name": "28.4",
+                "order": 10,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "28-4"
+              },
+              {
+                "id": "5990788",
+                "code": "28.8",
+                "name": "28.8",
+                "order": 15,
+                "product_count": 18,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "28-8"
+              },
+              {
+                "id": "6238355",
+                "code": "29",
+                "name": "29",
+                "order": 20,
+                "product_count": 17,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "29"
+              },
+              {
+                "id": "296193353",
+                "code": "29.4",
+                "name": "29.4",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "29-4"
+              },
+              {
+                "id": "180696856",
+                "code": "29.5",
+                "name": "29.5",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "29-5"
+              },
+              {
+                "id": "4882956",
+                "code": "30",
+                "name": "30",
+                "order": 25,
+                "product_count": 25,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "30"
+              },
+              {
+                "id": "5750458",
+                "code": "30.2",
+                "name": "30.2",
+                "order": 30,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "30-2"
+              },
+              {
+                "id": "5746133",
+                "code": "30.6",
+                "name": "30.6",
+                "order": 35,
+                "product_count": 4,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "30-6"
+              },
+              {
+                "id": "6521900",
+                "code": "31",
+                "name": "31",
+                "order": 40,
+                "product_count": 5,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "31"
+              },
+              {
+                "id": "6239576",
+                "code": "33",
+                "name": "33",
+                "order": 45,
+                "product_count": 3,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "33"
+              },
+              {
+                "id": "6462569",
+                "code": "36",
+                "name": "36",
+                "order": 50,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "36"
+              },
+              {
+                "id": "6524019",
+                "code": "38",
+                "name": "38",
+                "order": 55,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "38"
+              },
+              {
+                "id": "106993691",
+                "code": "43.7",
+                "name": "43.7",
+                "order": 65,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "43-7"
+              },
+              {
+                "id": "163683259",
+                "code": "44",
+                "name": "44",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "44"
+              },
+              {
+                "id": "104672755",
+                "code": "45",
+                "name": "45",
+                "order": 70,
+                "product_count": 9,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "45"
+              }
+            ],
+            "slug": "do-50"
+          },
+          {
+            "id": "92066319",
+            "code": "group_od 50.1 do 55",
+            "name": "od 50.1 do 55",
+            "product_count": 3,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "165598565",
+                "code": "50.5",
+                "name": "50.5",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "50-5"
+              },
+              {
+                "id": "179639694",
+                "code": "52",
+                "name": "52",
+                "order": 0,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "52"
+              }
+            ],
+            "slug": "od-50-1-do-55"
+          },
+          {
+            "id": "92066321",
+            "code": "group_od 55.1 do 60",
+            "name": "od 55.1 do 60",
+            "product_count": 421,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "5775319",
+                "code": "56",
+                "name": "56",
+                "order": 90,
+                "product_count": 3,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "56"
+              },
+              {
+                "id": "5740176",
+                "code": "57.2",
+                "name": "57.2",
+                "order": 105,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "57-2"
+              },
+              {
+                "id": "6520056",
+                "code": "57.4",
+                "name": "57.4",
+                "order": 110,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "57-4"
+              },
+              {
+                "id": "5725033",
+                "code": "57.5",
+                "name": "57.5",
+                "order": 115,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "57-5"
+              },
+              {
+                "id": "4995906",
+                "code": "57.6",
+                "name": "57.6",
+                "order": 120,
+                "product_count": 5,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "57-6"
+              },
+              {
+                "id": "4823297",
+                "code": "58",
+                "name": "58",
+                "order": 125,
+                "product_count": 45,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "58"
+              },
+              {
+                "id": "6238471",
+                "code": "58.1",
+                "name": "58.1",
+                "order": 130,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "58-1"
+              },
+              {
+                "id": "5230934",
+                "code": "58.2",
+                "name": "58.2",
+                "order": 135,
+                "product_count": 3,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "58-2"
+              },
+              {
+                "id": "4928653",
+                "code": "58.3",
+                "name": "58.3",
+                "order": 140,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "58-3"
+              },
+              {
+                "id": "5776700",
+                "code": "58.4",
+                "name": "58.4",
+                "order": 145,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "58-4"
+              },
+              {
+                "id": "5015823",
+                "code": "58.5",
+                "name": "58.5",
+                "order": 150,
+                "product_count": 5,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "58-5"
+              },
+              {
+                "id": "4911225",
+                "code": "59",
+                "name": "59",
+                "order": 155,
+                "product_count": 186,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "59"
+              },
+              {
+                "id": "4935188",
+                "code": "59.2",
+                "name": "59.2",
+                "order": 165,
+                "product_count": 50,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "59-2"
+              },
+              {
+                "id": "5981527",
+                "code": "59.4",
+                "name": "59.4",
+                "order": 170,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "59-4"
+              },
+              {
+                "id": "4812398",
+                "code": "59.5",
+                "name": "59.5",
+                "order": 175,
+                "product_count": 30,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "59-5"
+              },
+              {
+                "id": "6541642",
+                "code": "59.6",
+                "name": "59.6",
+                "order": 180,
+                "product_count": 4,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "59-6"
+              },
+              {
+                "id": "5594397",
+                "code": "59.8",
+                "name": "59.8",
+                "order": 185,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "59-8"
+              },
+              {
+                "id": "4823546",
+                "code": "60",
+                "name": "60",
+                "order": 190,
+                "product_count": 78,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "60"
+              }
+            ],
+            "slug": "od-55-1-do-60"
+          },
+          {
+            "id": "92066323",
+            "code": "group_od 60.1 do 65",
+            "name": "od 60.1 do 65",
+            "product_count": 24,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "5744001",
+                "code": "60.2",
+                "name": "60.2",
+                "order": 195,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "60-2"
+              },
+              {
+                "id": "5200446",
+                "code": "60.6",
+                "name": "60.6",
+                "order": 205,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "60-6"
+              },
+              {
+                "id": "6552062",
+                "code": "61",
+                "name": "61",
+                "order": 210,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "61"
+              },
+              {
+                "id": "103888047",
+                "code": "61.4",
+                "name": "61.4",
+                "order": 215,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "61-4"
+              },
+              {
+                "id": "5655513",
+                "code": "62",
+                "name": "62",
+                "order": 230,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "62"
+              },
+              {
+                "id": "179784616",
+                "code": "64",
+                "name": "64",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "64"
+              },
+              {
+                "id": "133823500",
+                "code": "64.4",
+                "name": "64.4",
+                "order": 235,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "64-4"
+              },
+              {
+                "id": "6494220",
+                "code": "65",
+                "name": "65",
+                "order": 240,
+                "product_count": 13,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "65"
+              }
+            ],
+            "slug": "od-60-1-do-65"
+          },
+          {
+            "id": "92066325",
+            "code": "group_od 65.1 do 70",
+            "name": "od 65.1 do 70",
+            "product_count": 14,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "180493688",
+                "code": "65.8",
+                "name": "65.8",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "65-8"
+              },
+              {
+                "id": "5589879",
+                "code": "68",
+                "name": "68",
+                "order": 245,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "68"
+              },
+              {
+                "id": "5230357",
+                "code": "68.5",
+                "name": "68.5",
+                "order": 250,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "68-5"
+              },
+              {
+                "id": "6519594",
+                "code": "69",
+                "name": "69",
+                "order": 255,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "69"
+              },
+              {
+                "id": "5988541",
+                "code": "70",
+                "name": "70",
+                "order": 265,
+                "product_count": 9,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "70"
+              }
+            ],
+            "slug": "od-65-1-do-70"
+          },
+          {
+            "id": "92066329",
+            "code": "group_od 70.1 do 75",
+            "name": "od 70.1 do 75",
+            "product_count": 28,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "5117194",
+                "code": "71",
+                "name": "71",
+                "order": 275,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "71"
+              },
+              {
+                "id": "6517067",
+                "code": "71.8",
+                "name": "71.8",
+                "order": 285,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "71-8"
+              },
+              {
+                "id": "5132274",
+                "code": "72",
+                "name": "72",
+                "order": 290,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "72"
+              },
+              {
+                "id": "6516146",
+                "code": "72.5",
+                "name": "72.5",
+                "order": 295,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "72-5"
+              },
+              {
+                "id": "6476019",
+                "code": "73",
+                "name": "73",
+                "order": 300,
+                "product_count": 6,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "73"
+              },
+              {
+                "id": "6445581",
+                "code": "74",
+                "name": "74",
+                "order": 305,
+                "product_count": 3,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "74"
+              },
+              {
+                "id": "6459095",
+                "code": "74.4",
+                "name": "74.4",
+                "order": 310,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "74-4"
+              },
+              {
+                "id": "4998697",
+                "code": "74.5",
+                "name": "74.5",
+                "order": 315,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "74-5"
+              },
+              {
+                "id": "4874592",
+                "code": "75",
+                "name": "75",
+                "order": 325,
+                "product_count": 9,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "75"
+              }
+            ],
+            "slug": "od-70-1-do-75"
+          },
+          {
+            "id": "92066331",
+            "code": "group_od 75.1",
+            "name": "od 75.1",
+            "product_count": 127,
+            "is_group": true,
+            "filter_value": [
+              {
+                "id": "5753766",
+                "code": "75.2",
+                "name": "75.2",
+                "order": 330,
+                "product_count": 4,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "75-2"
+              },
+              {
+                "id": "177588620",
+                "code": "76",
+                "name": "76",
+                "order": 0,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "76"
+              },
+              {
+                "id": "5133010",
+                "code": "77",
+                "name": "77",
+                "order": 350,
+                "product_count": 15,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "77"
+              },
+              {
+                "id": "108598398",
+                "code": "77.8",
+                "name": "77.8",
+                "order": 360,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "77-8"
+              },
+              {
+                "id": "4995684",
+                "code": "78",
+                "name": "78",
+                "order": 370,
+                "product_count": 17,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "78"
+              },
+              {
+                "id": "5741666",
+                "code": "79.2",
+                "name": "79.2",
+                "order": 380,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "79-2"
+              },
+              {
+                "id": "80916889",
+                "code": "79.5",
+                "name": "79.5",
+                "order": 385,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "79-5"
+              },
+              {
+                "id": "5734252",
+                "code": "80",
+                "name": "80",
+                "order": 390,
+                "product_count": 19,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "80"
+              },
+              {
+                "id": "5199696",
+                "code": "80.2",
+                "name": "80.2",
+                "order": 395,
+                "product_count": 8,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "80-2"
+              },
+              {
+                "id": "111689631",
+                "code": "81",
+                "name": "81",
+                "order": 400,
+                "product_count": 4,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "81"
+              },
+              {
+                "id": "5733733",
+                "code": "81.2",
+                "name": "81.2",
+                "order": 405,
+                "product_count": 3,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "81-2"
+              },
+              {
+                "id": "5317717",
+                "code": "81.6",
+                "name": "81.6",
+                "order": 410,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "81-6"
+              },
+              {
+                "id": "109124654",
+                "code": "83",
+                "name": "83",
+                "order": 415,
+                "product_count": 19,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "83"
+              },
+              {
+                "id": "5230833",
+                "code": "86",
+                "name": "86",
+                "order": 430,
+                "product_count": 3,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "86"
+              },
+              {
+                "id": "6460275",
+                "code": "88",
+                "name": "88",
+                "order": 445,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "88"
+              },
+              {
+                "id": "5064962",
+                "code": "89",
+                "name": "89",
+                "order": 455,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "89"
+              },
+              {
+                "id": "5231115",
+                "code": "90",
+                "name": "90",
+                "order": 470,
+                "product_count": 18,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "90"
+              },
+              {
+                "id": "133434006",
+                "code": "90.4",
+                "name": "90.4",
+                "order": 475,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "90-4"
+              },
+              {
+                "id": "96786675",
+                "code": "91",
+                "name": "91",
+                "order": 480,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "91"
+              },
+              {
+                "id": "5754669",
+                "code": "91.5",
+                "name": "91.5",
+                "order": 490,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "91-5"
+              },
+              {
+                "id": "5723440",
+                "code": "91.6",
+                "name": "91.6",
+                "order": 495,
+                "product_count": 2,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "91-6"
+              },
+              {
+                "id": "6545209",
+                "code": "95",
+                "name": "95",
+                "order": 510,
+                "product_count": 1,
+                "hint": null,
+                "is_group": false,
+                "filter_value": [],
+                "slug": "95"
+              }
+            ],
+            "slug": "od-75-1"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623047,
+        "code": "liczba pól grzewczych",
+        "name": "LICZBA PÓL GRZEWCZYCH",
+        "slug": "liczba-pol-grzewczych",
+        "has_description": false,
+        "order": 14,
+        "position": "LEFT",
+        "slug_order": 35617,
+        "filter_value": [
+          {
+            "id": "5131497",
+            "code": "1",
+            "name": "1",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "1"
+          },
+          {
+            "id": "4882962",
+            "code": "2",
+            "name": "2",
+            "product_count": 81,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "2"
+          },
+          {
+            "id": "4995591",
+            "code": "3",
+            "name": "3",
+            "product_count": 25,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "3"
+          },
+          {
+            "id": "4812413",
+            "code": "4",
+            "name": "4",
+            "product_count": 506,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "4"
+          },
+          {
+            "id": "4874782",
+            "code": "5",
+            "name": "5",
+            "product_count": 84,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "5"
+          },
+          {
+            "id": "5231117",
+            "code": "6",
+            "name": "6",
+            "product_count": 6,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "6"
+          },
+          {
+            "id": "136237086",
+            "code": "9",
+            "name": "9",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "9"
+          },
+          {
+            "id": "111096021",
+            "code": "10",
+            "name": "10",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "10"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623059,
+        "code": "napięcie zasilania [v]",
+        "name": "NAPIĘCIE ZASILANIA [V]",
+        "slug": "napiecie-zasilania-v",
+        "has_description": true,
+        "order": 15,
+        "position": "LEFT",
+        "slug_order": 60384,
+        "filter_value": [
+          {
+            "id": "8367783",
+            "code": "group_230",
+            "name": "230",
+            "product_count": 681,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "230"
+          },
+          {
+            "id": "8367785",
+            "code": "group_400",
+            "name": "400",
+            "product_count": 151,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "400"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 1961480,
+        "code": "Łączenie pól grzejnych",
+        "name": "ŁĄCZENIE PÓL GRZEJNYCH",
+        "slug": "laczenie-pol-grzejnych",
+        "has_description": false,
+        "order": 16,
+        "position": "LEFT",
+        "slug_order": 298085,
+        "filter_value": [
+          {
+            "id": "130903878",
+            "code": "Tak",
+            "name": "Tak",
+            "product_count": 257,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          },
+          {
+            "id": "202617329",
+            "code": "group_Nie",
+            "name": "Nie",
+            "product_count": 133,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "group-nie"
+          }
+        ],
+        "value_count_on_front": 4,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 2005106,
+        "code": "z okapem",
+        "name": "Z OKAPEM",
+        "slug": "z-okapem",
+        "has_description": true,
+        "order": 17,
+        "position": "LEFT",
+        "slug_order": 110396,
+        "filter_value": [
+          {
+            "id": "132538456",
+            "code": "Tak",
+            "name": "Tak",
+            "product_count": 42,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          },
+          {
+            "id": "132535606",
+            "code": "Nie",
+            "name": "Nie",
+            "product_count": 402,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "nie"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623037,
+        "code": "wykonanie płyty grzewczej",
+        "name": "WYKONANIE PŁYTY GRZEWCZEJ",
+        "slug": "wykonanie-plyty-grzewczej",
+        "has_description": true,
+        "order": 18,
+        "position": "LEFT",
+        "slug_order": 35619,
+        "filter_value": [
+          {
+            "id": "92066467",
+            "code": "group_ Stal nierdzewna",
+            "name": " Stal nierdzewna",
+            "product_count": 79,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "stal-nierdzewna"
+          },
+          {
+            "id": "92066459",
+            "code": "group_Bez szlifu",
+            "name": "Bez szlifu",
+            "product_count": 72,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "bez-szlifu"
+          },
+          {
+            "id": "133817862",
+            "code": "Bezramkowa ze ściętym frontem",
+            "name": "Bezramkowa ze ściętym frontem",
+            "product_count": 5,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "bezramkowa-ze-scietym-frontem"
+          },
+          {
+            "id": "92066385",
+            "code": "group_Ceramiczne",
+            "name": "Ceramiczne",
+            "product_count": 110,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "ceramiczne"
+          },
+          {
+            "id": "92066397",
+            "code": "group_Emaliowane",
+            "name": "Emaliowane",
+            "product_count": 78,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "emaliowane"
+          },
+          {
+            "id": "5198636",
+            "code": "Ozdobny szlif z przodu i po bokach",
+            "name": "Ozdobny szlif z przodu i po bokach",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "ozdobny-szlif-z-przodu-i-po-bokach"
+          },
+          {
+            "id": "173462345",
+            "code": "Stal szlachetna",
+            "name": "Stal szlachetna",
+            "product_count": 5,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "stal-szlachetna"
+          },
+          {
+            "id": "146752804",
+            "code": "Stalowe z elementem szklanym",
+            "name": "Stalowe z elementem szklanym",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "stalowe-z-elementem-szklanym"
+          },
+          {
+            "id": "148386590",
+            "code": "Szklane - bez ramki",
+            "name": "Szklane - bez ramki",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "szklane-bez-ramki"
+          },
+          {
+            "id": "33214037",
+            "code": "group_Szkło ceramiczne",
+            "name": "Szkło ceramiczne",
+            "product_count": 384,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "szklo-ceramiczne"
+          },
+          {
+            "id": "152426442",
+            "code": "Szkło ceramiczne - bez szlifu",
+            "name": "Szkło ceramiczne - bez szlifu",
+            "product_count": 2,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "szklo-ceramiczne-bez-szlifu"
+          },
+          {
+            "id": "204126549",
+            "code": "Vetroceramic",
+            "name": "Vetroceramic",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "vetroceramic"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623039,
+        "code": "sterowanie płyty grzewczej",
+        "name": "STEROWANIE PŁYTY GRZEWCZEJ",
+        "slug": "sterowanie-plyty-grzewczej",
+        "has_description": true,
+        "order": 19,
+        "position": "LEFT",
+        "slug_order": 102472,
+        "filter_value": [
+          {
+            "id": "171174387",
+            "code": "group_Dotykowe",
+            "name": "Dotykowe",
+            "product_count": 487,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "group-dotykowe"
+          },
+          {
+            "id": "4823300",
+            "code": "Mechaniczne",
+            "name": "Mechaniczne",
+            "product_count": 224,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "mechaniczne"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 2567874,
+        "code": "połączenie z okapem",
+        "name": "POŁĄCZENIE Z OKAPEM",
+        "slug": "polaczenie-z-okapem",
+        "has_description": false,
+        "order": 20,
+        "position": "LEFT",
+        "slug_order": 205782,
+        "filter_value": [
+          {
+            "id": "149479368",
+            "code": "Tak",
+            "name": "Tak",
+            "product_count": 112,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          },
+          {
+            "id": "149478794",
+            "code": "Nie",
+            "name": "Nie",
+            "product_count": 591,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "nie"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623056,
+        "code": "ruszt płyty grzewczej",
+        "name": "RUSZT PŁYTY GRZEWCZEJ",
+        "slug": "ruszt-plyty-grzewczej",
+        "has_description": true,
+        "order": 21,
+        "position": "LEFT",
+        "slug_order": 35621,
+        "filter_value": [
+          {
+            "id": "92066431",
+            "code": "group_Emaliowany",
+            "name": "Emaliowany",
+            "product_count": 26,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "emaliowany"
+          },
+          {
+            "id": "8367801",
+            "code": "group_Żeliwny",
+            "name": "Żeliwny",
+            "product_count": 185,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "zeliwny"
+          },
+          {
+            "id": "4928796",
+            "code": "Dwuczęściowy",
+            "name": "Dwuczęściowy",
+            "product_count": 16,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "dwuczesciowy"
+          },
+          {
+            "id": "5589880",
+            "code": "Trzyczęściowy",
+            "name": "Trzyczęściowy",
+            "product_count": 16,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "trzyczesciowy"
+          },
+          {
+            "id": "5047357",
+            "code": "Czteroczęściowy",
+            "name": "Czteroczęściowy",
+            "product_count": 6,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "czteroczesciowy"
+          },
+          {
+            "id": "5775817",
+            "code": "Pięcioczęściowy",
+            "name": "Pięcioczęściowy",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "piecioczesciowy"
+          },
+          {
+            "id": "115703502",
+            "code": "group_Pojedynczy",
+            "name": "Pojedynczy",
+            "product_count": 1,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "pojedynczy"
+          },
+          {
+            "id": "115701398",
+            "code": "group_Brak",
+            "name": "Brak",
+            "product_count": 471,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "brak"
+          }
+        ],
+        "value_count_on_front": 5,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 3509564,
+        "code": "możliwość montażu na równi z blatem",
+        "name": "MOŻLIWOŚĆ MONTAŻU NA RÓWNI Z BLATEM",
+        "slug": "mozliwosc-montazu-na-rowni-z-blatem",
+        "has_description": false,
+        "order": 22,
+        "position": "LEFT",
+        "slug_order": 298087,
+        "filter_value": [
+          {
+            "id": "181508398",
+            "code": "Tak",
+            "name": "Tak",
+            "product_count": 164,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          },
+          {
+            "id": "181508568",
+            "code": "Nie",
+            "name": "Nie",
+            "product_count": 492,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "nie"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 623040,
+        "code": "wskaźnik ciepła resztkowego",
+        "name": "WSKAŹNIK CIEPŁA RESZTKOWEGO",
+        "slug": "wskaznik-ciepla-resztkowego",
+        "has_description": true,
+        "order": 23,
+        "position": "LEFT",
+        "slug_order": 35623,
+        "filter_value": [
+          {
+            "id": "115702562",
+            "code": "group_Tak",
+            "name": "Tak",
+            "product_count": 496,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          },
+          {
+            "id": "115703448",
+            "code": "group_Nie",
+            "name": "Nie",
+            "product_count": 194,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "nie"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 1795262,
+        "code": "palnik wok",
+        "name": "PALNIK WOK",
+        "slug": "palnik-wok",
+        "has_description": false,
+        "order": 24,
+        "position": "LEFT",
+        "slug_order": 89616,
+        "filter_value": [
+          {
+            "id": "119717210",
+            "code": "Tak",
+            "name": "Tak",
+            "product_count": 115,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "tak"
+          },
+          {
+            "id": "119717534",
+            "code": "Nie",
+            "name": "Nie",
+            "product_count": 113,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "nie"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "TEXT",
+        "text_search": false,
+        "text_search_placeholder": null
+      },
+      {
+        "id": 0,
+        "code": "OPINIONS_AVG_STARS",
+        "name": "OCENA UŻYTKOWNIKÓW",
+        "slug": "OPINION",
+        "has_description": false,
+        "order": 25,
+        "position": "LEFT",
+        "slug_order": null,
+        "filter_value": [
+          {
+            "id": "5",
+            "code": null,
+            "name": "5",
+            "product_count": 120,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "5"
+          },
+          {
+            "id": "4",
+            "code": null,
+            "name": "od 4",
+            "product_count": 479,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "4"
+          },
+          {
+            "id": "3",
+            "code": null,
+            "name": "od 3",
+            "product_count": 505,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "3"
+          },
+          {
+            "id": "2",
+            "code": null,
+            "name": "od 2",
+            "product_count": 514,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "2"
+          },
+          {
+            "id": "1",
+            "code": null,
+            "name": "od 1",
+            "product_count": 517,
+            "is_group": false,
+            "filter_value": [],
+            "slug": "1"
+          }
+        ],
+        "value_count_on_front": 0,
+        "show_product_count": true,
+        "hidden": false,
+        "optional": false,
+        "value_display_type": "",
+        "text_search": false,
+        "text_search_placeholder": null
+      }
+    ]
+  }
+}

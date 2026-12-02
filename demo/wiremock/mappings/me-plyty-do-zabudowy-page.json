@@ -1,0 +1,16 @@
+{
+  "name": "Media Expert 'Plyty do zabudowy' listing page (synthetic page, real sidebar markup)",
+  "request": {
+    "method": "GET",
+    "url": "/agd-do-zabudowy/plyty-do-zabudowy"
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "text/html; charset=utf-8" },
+    "bodyFileName": "me/plyty-do-zabudowy-page.synthetic.html"
+  },
+  "metadata": {
+    "fixture": "synthetic",
+    "note": "Synthetic page skeleton and state id around the real captured #filtersBox fragment of https://www.mediaexpert.pl/agd-do-zabudowy/plyty-do-zabudowy."
+  }
+}
